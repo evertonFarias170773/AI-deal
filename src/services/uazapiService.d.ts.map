@@ -1,0 +1,1 @@
+{"version":3,"file":"uazapiService.d.ts","sourceRoot":"","sources":["uazapiService.ts"],"names":[],"mappings":"AAIA;;;GAGG;AAGH,qBAAa,aAAa;IACtB,OAAO,CAAC,MAAM,CAAS;IACvB,OAAO,CAAC,KAAK,CAAS;IACtB,OAAO,CAAC,UAAU,CAAS;;IAY3B;;OAEG;IACG,cAAc,CAAC,aAAa,EAAE,MAAM,EAAE,QAAQ,EAAE,MAAM,GAAG,OAAO,CAAC,OAAO,CAAC;CA6BlF"}
